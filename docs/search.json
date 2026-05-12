@@ -1,0 +1,198 @@
+[
+  {
+    "objectID": "analytics.html",
+    "href": "analytics.html",
+    "title": "Google Analytics 4 Work",
+    "section": "",
+    "text": "This page shows my work using Google Analytics 4 to see website performance, user behavior, and marketing opportunities. These assignments helped me learn how GA4 collects data, tracks events, shows traffic sources, and makes business decisions.\n\n\nA data stream is where website or app data enters a GA4 property. In this assignment, I reviewed the data stream setup and learned how GA4 connects a website to analytics reports.\n\n\n\nGA4 Data Streams\n\n\n\n\n\nGA4 tracks actions as events. Important events can be viewing a product, adding an item to the cart, and completing a purchase. These events help businesses understand what users are doing before they convert.\nIn my analysis, I identified these important events:\n\nView item: when a user views a product page\nAdd to cart: when a user adds a product to their cart\nPurchase: when a user completes a purchase\n\n\n\n\nThe traffic acquisition report helped me see which channels brought engaged users to the website. From the report, Cross-network had the strongest engaged sessions, with 30,788 engaged sessions.\n\n\n\nGA4 Traffic Acquisition Report\n\n\n\n\n\nThe main insight from this report is that traffic quality matters, not just quantity. A channel that brings users can be more valuable because those users are more likely to interact with the content, view products, or complete actions.\nFrom this, I would recommend putting more attention into the strongest traffic channels and testing campaigns that bring users who are likely to be engaged.\n\n\n\nI also used GA4 funnel exploration to see how users moved in the purchase process. The funnel showed that 42,001 users started at the first open/visit step, but only about 1.1% completed a purchase. This means many users dropped off before buying.\n\n\n\nGA4 Funnel Exploration\n\n\n\n\n\nThe biggest opportunity is improving the checkout or purchase process. If many users view products but don’t complete a purchase, the business should look at problems like confusing checkout steps, weak product pages, high prices, or lack of trust.\n\n\n\nGA4 can also connect with other tools, such as Google Ads and BigQuery. These integrations help businesses connect marketing activity with website performance.\n\n\n\nGA4 Product Links and Integrations\n\n\n\n\n\nGoogle Analytics helps businesses make better marketing decisions. Instead of guessing, these businesses can use data to see where visitors come from, what they do on the website, and where they stop before fully buying something.\nThis work clearly shows my ability to read analytics reports, explain data, and turn these findings into marketing recommendations."
+  },
+  {
+    "objectID": "analytics.html#ga4-setup-and-data-streams",
+    "href": "analytics.html#ga4-setup-and-data-streams",
+    "title": "Google Analytics 4 Work",
+    "section": "",
+    "text": "A data stream is where website or app data enters a GA4 property. In this assignment, I reviewed the data stream setup and learned how GA4 connects a website to analytics reports.\n\n\n\nGA4 Data Streams"
+  },
+  {
+    "objectID": "analytics.html#events-and-conversions",
+    "href": "analytics.html#events-and-conversions",
+    "title": "Google Analytics 4 Work",
+    "section": "",
+    "text": "GA4 tracks actions as events. Important events can be viewing a product, adding an item to the cart, and completing a purchase. These events help businesses understand what users are doing before they convert.\nIn my analysis, I identified these important events:\n\nView item: when a user views a product page\nAdd to cart: when a user adds a product to their cart\nPurchase: when a user completes a purchase"
+  },
+  {
+    "objectID": "analytics.html#traffic-acquisition-analysis",
+    "href": "analytics.html#traffic-acquisition-analysis",
+    "title": "Google Analytics 4 Work",
+    "section": "",
+    "text": "The traffic acquisition report helped me see which channels brought engaged users to the website. From the report, Cross-network had the strongest engaged sessions, with 30,788 engaged sessions.\n\n\n\nGA4 Traffic Acquisition Report"
+  },
+  {
+    "objectID": "analytics.html#key-insight",
+    "href": "analytics.html#key-insight",
+    "title": "Google Analytics 4 Work",
+    "section": "",
+    "text": "The main insight from this report is that traffic quality matters, not just quantity. A channel that brings users can be more valuable because those users are more likely to interact with the content, view products, or complete actions.\nFrom this, I would recommend putting more attention into the strongest traffic channels and testing campaigns that bring users who are likely to be engaged."
+  },
+  {
+    "objectID": "analytics.html#funnel-exploration",
+    "href": "analytics.html#funnel-exploration",
+    "title": "Google Analytics 4 Work",
+    "section": "",
+    "text": "I also used GA4 funnel exploration to see how users moved in the purchase process. The funnel showed that 42,001 users started at the first open/visit step, but only about 1.1% completed a purchase. This means many users dropped off before buying.\n\n\n\nGA4 Funnel Exploration"
+  },
+  {
+    "objectID": "analytics.html#funnel-finding",
+    "href": "analytics.html#funnel-finding",
+    "title": "Google Analytics 4 Work",
+    "section": "",
+    "text": "The biggest opportunity is improving the checkout or purchase process. If many users view products but don’t complete a purchase, the business should look at problems like confusing checkout steps, weak product pages, high prices, or lack of trust."
+  },
+  {
+    "objectID": "analytics.html#ga4-integrations",
+    "href": "analytics.html#ga4-integrations",
+    "title": "Google Analytics 4 Work",
+    "section": "",
+    "text": "GA4 can also connect with other tools, such as Google Ads and BigQuery. These integrations help businesses connect marketing activity with website performance.\n\n\n\nGA4 Product Links and Integrations"
+  },
+  {
+    "objectID": "analytics.html#why-this-matters",
+    "href": "analytics.html#why-this-matters",
+    "title": "Google Analytics 4 Work",
+    "section": "",
+    "text": "Google Analytics helps businesses make better marketing decisions. Instead of guessing, these businesses can use data to see where visitors come from, what they do on the website, and where they stop before fully buying something.\nThis work clearly shows my ability to read analytics reports, explain data, and turn these findings into marketing recommendations."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Alexander Alonso",
+    "section": "",
+    "text": "Welcome to my professional portfolio website.\nI am interested in digital marketing, SEO, data analytics, and business management. This website showcases my class projects, dashboards, Google Analytics work, and Quarto presentation skills.\n\n\nI am a student in Cal Poly Pomona, learning skills in marketing analytics, website optimization, and data visualization. I enjoy knowing how data can help businesses understand customers, improve marketing decisions, and measure performance.\n\n\n\nThis portfolio includes work related to:\n\nDigital marketing\nSearch engine optimization\nGoogle Analytics 4\nData visualization\nQuarto and Revealjs\nBusiness and marketing strategy\n\n\n\n\nMy career interest is in marketing. I want to use data to help businesses make smarter decisions and improve their performance."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Alexander Alonso",
+    "section": "",
+    "text": "I am a student in Cal Poly Pomona, learning skills in marketing analytics, website optimization, and data visualization. I enjoy knowing how data can help businesses understand customers, improve marketing decisions, and measure performance."
+  },
+  {
+    "objectID": "index.html#portfolio-focus",
+    "href": "index.html#portfolio-focus",
+    "title": "Alexander Alonso",
+    "section": "",
+    "text": "This portfolio includes work related to:\n\nDigital marketing\nSearch engine optimization\nGoogle Analytics 4\nData visualization\nQuarto and Revealjs\nBusiness and marketing strategy"
+  },
+  {
+    "objectID": "index.html#career-interest",
+    "href": "index.html#career-interest",
+    "title": "Alexander Alonso",
+    "section": "",
+    "text": "My career interest is in marketing. I want to use data to help businesses make smarter decisions and improve their performance."
+  },
+  {
+    "objectID": "dashboard.html",
+    "href": "dashboard.html",
+    "title": "Data Visualization Dashboard",
+    "section": "",
+    "text": "This dashboard showcases selected data visualizations from my R and Quarto assignments that I liked the most. These examples show my ability to clean data, transform variables, create graphs, and explain patterns using visual evidence.\n\n\n\n\n\nGDP per Capita and Student/Teacher Ratio\n\n\nThis visualization shows the relationship between GDP per capita and student/teacher ratio. The data was joined using a common country code, then visualized with population represented by point size and region represented by color.\n\n\n\nGDP per Capita and Student/Teacher Ratio\n\n\n\n\nThe graph suggests that countries with higher GDP per capita often have lower student/teacher ratios.\n\n\n\n\n\nThis visualization used the Gapminder dataset filtered to Asian countries in 2007. I created charts showing the top and bottom countries by life expectancy.\n\nlibrary(tidyverse)\n\n── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──\n✔ dplyr     1.1.4     ✔ readr     2.1.6\n✔ forcats   1.0.1     ✔ stringr   1.6.0\n✔ ggplot2   4.0.1     ✔ tibble    3.3.1\n✔ lubridate 1.9.4     ✔ tidyr     1.3.2\n✔ purrr     1.2.1     \n── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──\n✖ dplyr::filter() masks stats::filter()\n✖ dplyr::lag()    masks stats::lag()\nℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors\n\nlibrary(gapminder)\n\nasia_2007 &lt;- gapminder %&gt;%\n  filter(continent == \"Asia\", year == 2007)\n\ntop5_asia &lt;- asia_2007 %&gt;%\n  slice_max(lifeExp, n = 5)\n\ntop5_plot &lt;- top5_asia %&gt;%\n  ggplot(aes(x = reorder(country, lifeExp), y = lifeExp, fill = country)) +\n  geom_col() +\n  coord_flip() +\n  labs(\n    title = \"Top 5 Asian Countries\",\n    subtitle = \"by Life Expectancy in 2007\",\n    x = \"Country\",\n    y = \"Life Expectancy\"\n  ) +\n  theme_minimal() +\n  theme(legend.position = \"none\")\n\ntop5_plot\n\n\n\n\n\n\n\n\n\nlibrary(tidyverse)\nlibrary(gapminder)\n\nasia_2007 &lt;- gapminder %&gt;%\n  filter(continent == \"Asia\", year == 2007)\n\nbottom5_asia &lt;- asia_2007 %&gt;%\n  slice_min(lifeExp, n = 5)\n\nbottom5_plot &lt;- bottom5_asia %&gt;%\n  ggplot(aes(x = reorder(country, lifeExp), y = lifeExp, fill = country)) +\n  geom_col() +\n  coord_flip() +\n  labs(\n    title = \"Bottom 5 Asian Countries\",\n    subtitle = \"by Life Expectancy in 2007\",\n    x = \"Country\",\n    y = \"Life Expectancy\"\n  ) +\n  theme_minimal() +\n  theme(legend.position = \"none\")\n\nbottom5_plot\n\n\n\n\n\n\n\n\n\n\nThe chart shows a clear difference between the highest and lowest life expectancy countries in Asia.\n\n\n\n\n\nThis visualization used a reusable function to count and graph different categories from an animal outcomes dataset.\n\ndraw_count_chart &lt;- function(data, variable) {\n  data |&gt; \n    count({{ variable }}) |&gt; \n    arrange(desc(n)) |&gt; \n    slice_head(n = 10) |&gt; \n    ggplot(aes(x = reorder({{ variable }}, n), y = n)) +\n    geom_col() +\n    coord_flip() +\n    labs(\n      title = \"Top 10 Counts\",\n      x = \"Category\",\n      y = \"Count\"\n    )\n}\n\n\n\n\nAnimal Outcomes Count Chart\n\n\n\n\n\nAnimal Outcomes Count Chart\n\n\n\n\nThe chart shows which animal outcome categories appeared most often in the dataset. This type of chart is useful because it quickly summarizes categorical data.\n\n\n\n\n\n\nData wrangling\nFiltering and joining datasets\nFactor ordering\nReusable R functions\nggplot2 data visualization\nQuarto reporting\nVisual interpretation"
+  },
+  {
+    "objectID": "dashboard.html#gdp-per-capita-and-studentteacher-ratio",
+    "href": "dashboard.html#gdp-per-capita-and-studentteacher-ratio",
+    "title": "Data Visualization Dashboard",
+    "section": "",
+    "text": "GDP per Capita and Student/Teacher Ratio\n\n\nThis visualization shows the relationship between GDP per capita and student/teacher ratio. The data was joined using a common country code, then visualized with population represented by point size and region represented by color.\n\n\n\nGDP per Capita and Student/Teacher Ratio\n\n\n\n\nThe graph suggests that countries with higher GDP per capita often have lower student/teacher ratios."
+  },
+  {
+    "objectID": "dashboard.html#top-and-bottom-asian-countries-by-life-expectancy",
+    "href": "dashboard.html#top-and-bottom-asian-countries-by-life-expectancy",
+    "title": "Data Visualization Dashboard",
+    "section": "",
+    "text": "This visualization used the Gapminder dataset filtered to Asian countries in 2007. I created charts showing the top and bottom countries by life expectancy.\n\nlibrary(tidyverse)\n\n── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──\n✔ dplyr     1.1.4     ✔ readr     2.1.6\n✔ forcats   1.0.1     ✔ stringr   1.6.0\n✔ ggplot2   4.0.1     ✔ tibble    3.3.1\n✔ lubridate 1.9.4     ✔ tidyr     1.3.2\n✔ purrr     1.2.1     \n── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──\n✖ dplyr::filter() masks stats::filter()\n✖ dplyr::lag()    masks stats::lag()\nℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors\n\nlibrary(gapminder)\n\nasia_2007 &lt;- gapminder %&gt;%\n  filter(continent == \"Asia\", year == 2007)\n\ntop5_asia &lt;- asia_2007 %&gt;%\n  slice_max(lifeExp, n = 5)\n\ntop5_plot &lt;- top5_asia %&gt;%\n  ggplot(aes(x = reorder(country, lifeExp), y = lifeExp, fill = country)) +\n  geom_col() +\n  coord_flip() +\n  labs(\n    title = \"Top 5 Asian Countries\",\n    subtitle = \"by Life Expectancy in 2007\",\n    x = \"Country\",\n    y = \"Life Expectancy\"\n  ) +\n  theme_minimal() +\n  theme(legend.position = \"none\")\n\ntop5_plot\n\n\n\n\n\n\n\n\n\nlibrary(tidyverse)\nlibrary(gapminder)\n\nasia_2007 &lt;- gapminder %&gt;%\n  filter(continent == \"Asia\", year == 2007)\n\nbottom5_asia &lt;- asia_2007 %&gt;%\n  slice_min(lifeExp, n = 5)\n\nbottom5_plot &lt;- bottom5_asia %&gt;%\n  ggplot(aes(x = reorder(country, lifeExp), y = lifeExp, fill = country)) +\n  geom_col() +\n  coord_flip() +\n  labs(\n    title = \"Bottom 5 Asian Countries\",\n    subtitle = \"by Life Expectancy in 2007\",\n    x = \"Country\",\n    y = \"Life Expectancy\"\n  ) +\n  theme_minimal() +\n  theme(legend.position = \"none\")\n\nbottom5_plot\n\n\n\n\n\n\n\n\n\n\nThe chart shows a clear difference between the highest and lowest life expectancy countries in Asia."
+  },
+  {
+    "objectID": "dashboard.html#animal-outcomes-count-chart",
+    "href": "dashboard.html#animal-outcomes-count-chart",
+    "title": "Data Visualization Dashboard",
+    "section": "",
+    "text": "This visualization used a reusable function to count and graph different categories from an animal outcomes dataset.\n\ndraw_count_chart &lt;- function(data, variable) {\n  data |&gt; \n    count({{ variable }}) |&gt; \n    arrange(desc(n)) |&gt; \n    slice_head(n = 10) |&gt; \n    ggplot(aes(x = reorder({{ variable }}, n), y = n)) +\n    geom_col() +\n    coord_flip() +\n    labs(\n      title = \"Top 10 Counts\",\n      x = \"Category\",\n      y = \"Count\"\n    )\n}\n\n\n\n\nAnimal Outcomes Count Chart\n\n\n\n\n\nAnimal Outcomes Count Chart\n\n\n\n\nThe chart shows which animal outcome categories appeared most often in the dataset. This type of chart is useful because it quickly summarizes categorical data."
+  },
+  {
+    "objectID": "dashboard.html#skills-demonstrated",
+    "href": "dashboard.html#skills-demonstrated",
+    "title": "Data Visualization Dashboard",
+    "section": "",
+    "text": "Data wrangling\nFiltering and joining datasets\nFactor ordering\nReusable R functions\nggplot2 data visualization\nQuarto reporting\nVisual interpretation"
+  },
+  {
+    "objectID": "presentation.html",
+    "href": "presentation.html",
+    "title": "RevealJS Presentations",
+    "section": "",
+    "text": "This section showcases presentations I created using Quarto RevealJS. These projects show my ability to build interactive presentations, organize data findings, and communicate technical information.\nRevealJS allowed me to create presentations that combine written analysis, data visualization, and format layouts from Quarto.\n\n\n\n\n\n\n\nRPE Presentation Preview\n\n\nThis presentation focused on exploratory data analysis using R and Quarto. The project included data cleaning, visualization, and interpretation of patterns within the dataset.\nSkills demonstrated:\n\nData visualization\nExploratory data analysis\nQuarto formatting\nRevealJS slide design\nInterpretation of marketing-related data\n\nOpen Presentation\n\n\n\n\n\n\n\nThis presentation discussed advanced data structures and concepts used in programming and data analysis.\nOpen Presentation\n\n\n\n\nThis project focused on programming concepts in R, including workflows, problem solving, and analytical thinking.\nOpen Presentation\n\n\n\n\n\nThrough these presentations, I improved my skills in:\n\nPresenting technical information\nBuilding professional slide decks\nUsing Quarto and RevealJS\nCombining code, visuals, and written analysis\nOrganizing data-driven projects"
+  },
+  {
+    "objectID": "presentation.html#featured-presentation",
+    "href": "presentation.html#featured-presentation",
+    "title": "RevealJS Presentations",
+    "section": "",
+    "text": "RPE Presentation Preview\n\n\nThis presentation focused on exploratory data analysis using R and Quarto. The project included data cleaning, visualization, and interpretation of patterns within the dataset.\nSkills demonstrated:\n\nData visualization\nExploratory data analysis\nQuarto formatting\nRevealJS slide design\nInterpretation of marketing-related data\n\nOpen Presentation"
+  },
+  {
+    "objectID": "presentation.html#reflection-presentations",
+    "href": "presentation.html#reflection-presentations",
+    "title": "RevealJS Presentations",
+    "section": "",
+    "text": "This presentation discussed advanced data structures and concepts used in programming and data analysis.\nOpen Presentation\n\n\n\n\nThis project focused on programming concepts in R, including workflows, problem solving, and analytical thinking.\nOpen Presentation"
+  },
+  {
+    "objectID": "presentation.html#what-i-learned",
+    "href": "presentation.html#what-i-learned",
+    "title": "RevealJS Presentations",
+    "section": "",
+    "text": "Through these presentations, I improved my skills in:\n\nPresenting technical information\nBuilding professional slide decks\nUsing Quarto and RevealJS\nCombining code, visuals, and written analysis\nOrganizing data-driven projects"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Alexander Alonso Portfolio",
+    "section": "",
+    "text": "Insurance Research\n\n\n\n\nI did this research project to go into the causes behind rising auto insurance rates and how the issue affects consumers financially. The report analyzed industry trends, economic factors, and possible solutions to reduce insurance costs.\n\n\n\n\nResearch and analysis\nProblem solving\nBusiness writing\nData interpretation\nRecommendation development\n\n\n\n\nView Full Research Paper"
+  },
+  {
+    "objectID": "projects.html#rising-auto-insurance-rates-research",
+    "href": "projects.html#rising-auto-insurance-rates-research",
+    "title": "Alexander Alonso Portfolio",
+    "section": "",
+    "text": "Insurance Research\n\n\n\n\nI did this research project to go into the causes behind rising auto insurance rates and how the issue affects consumers financially. The report analyzed industry trends, economic factors, and possible solutions to reduce insurance costs.\n\n\n\n\nResearch and analysis\nProblem solving\nBusiness writing\nData interpretation\nRecommendation development\n\n\n\n\nView Full Research Paper"
+  },
+  {
+    "objectID": "projects.html#fortune-500-management-report",
+    "href": "projects.html#fortune-500-management-report",
+    "title": "Alexander Alonso Portfolio",
+    "section": "Fortune 500 Management Report",
+    "text": "Fortune 500 Management Report\n\n\n\nManagement Report\n\n\n\nOverview\nThis team project connected classroom management theories to real-world business practices through the analysis of a Fortune 500 company, Nike.\n\n\nSkills Used\n\nTeam collaboration\nStrategic analysis\nManagement theory\nResearch\nProfessional reporting\n\n\n\nFull Report\nView Full Management Report"
+  },
+  {
+    "objectID": "projects.html#resume-and-professional-writing",
+    "href": "projects.html#resume-and-professional-writing",
+    "title": "Alexander Alonso Portfolio",
+    "section": "Resume and Professional Writing",
+    "text": "Resume and Professional Writing\n \n\nOverview\nThis assignment focused on professional communication through resume and cover letter development.\n\n\nSkills Used\n\nProfessional writing\nResume development\nBusiness communication\nFormatting and design"
+  },
+  {
+    "objectID": "projects.html#business-letter-writing-practice",
+    "href": "projects.html#business-letter-writing-practice",
+    "title": "Alexander Alonso Portfolio",
+    "section": "Business Letter Writing Practice",
+    "text": "Business Letter Writing Practice\n\n\n\nBusiness Letter\n\n\n\nOverview\nThis project focused on writing professional business letters in a formal format. The assignment shows clarity, professionalism, and srructure.\n\n\nSkills Used\n\nProfessional communication\nBusiness writing\nFormatting\nWorkplace communication"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  }
+]
