@@ -1,0 +1,70 @@
+
+## Rising Auto Insurance Rates Research
+
+![Insurance Research](business-research-problem.png){width=80%}
+
+### Overview
+I did this research project to go into the causes behind rising auto insurance rates and how the issue affects consumers financially. The report analyzed industry trends, economic factors, and possible solutions to reduce insurance costs.
+
+### Skills Used
+- Research and analysis
+- Problem solving
+- Business writing
+- Data interpretation
+- Recommendation development
+
+### Full Report
+
+[View Full Research Paper](projects/insurance-report.pdf){target="_blank"}
+
+---
+
+## Fortune 500 Management Report
+
+![Management Report](business-management-report.png){width=80%}
+
+### Overview
+This team project connected classroom management theories to real-world business practices through the analysis of a Fortune 500 company, Nike.
+
+### Skills Used
+- Team collaboration
+- Strategic analysis
+- Management theory
+- Research
+- Professional reporting
+
+### Full Report
+
+[View Full Management Report](projects/management-report.pdf){target="_blank"}
+
+---
+
+## Resume and Professional Writing
+
+![Resume Project](business-resume.png){width=80%}
+![Resume Project](business-resume-2.png){width=80%}
+
+
+### Overview
+This assignment focused on professional communication through resume and cover letter development. 
+
+### Skills Used
+- Professional writing
+- Resume development
+- Business communication
+- Formatting and design
+
+---
+
+## Business Letter Writing Practice
+
+![Business Letter](business-letter.png){width=80%}
+
+### Overview
+This project focused on writing professional business letters in a formal format. The assignment shows clarity, professionalism, and srructure. 
+
+### Skills Used
+- Professional communication
+- Business writing
+- Formatting
+- Workplace communication

@@ -1,0 +1,122 @@
+# Data Visualization Dashboard
+
+This dashboard showcases selected data visualizations from my R and Quarto assignments that I liked the most. These examples show my ability to clean data, transform variables, create graphs, and explain patterns using visual evidence.
+
+## GDP per Capita and Student/Teacher Ratio
+
+![GDP per Capita and Student/Teacher Ratio](student-ratio-gdp-data.png)
+
+This visualization shows the relationship between GDP per capita and student/teacher ratio. The data was joined using a common country code, then visualized with population represented by point size and region represented by color.
+
+![GDP per Capita and Student/Teacher Ratio](student-ratio-gdp.png)
+
+### Key Insight
+
+The graph suggests that countries with higher GDP per capita often have lower student/teacher ratios.
+
+---
+
+## Top and Bottom Asian Countries by Life Expectancy
+
+This visualization used the Gapminder dataset filtered to Asian countries in 2007. I created charts showing the top and bottom countries by life expectancy.
+
+```{r}
+library(tidyverse)
+library(gapminder)
+
+asia_2007 <- gapminder %>%
+  filter(continent == "Asia", year == 2007)
+
+top5_asia <- asia_2007 %>%
+  slice_max(lifeExp, n = 5)
+
+top5_plot <- top5_asia %>%
+  ggplot(aes(x = reorder(country, lifeExp), y = lifeExp, fill = country)) +
+  geom_col() +
+  coord_flip() +
+  labs(
+    title = "Top 5 Asian Countries",
+    subtitle = "by Life Expectancy in 2007",
+    x = "Country",
+    y = "Life Expectancy"
+  ) +
+  theme_minimal() +
+  theme(legend.position = "none")
+
+top5_plot
+```
+
+
+```{r}
+library(tidyverse)
+library(gapminder)
+
+asia_2007 <- gapminder %>%
+  filter(continent == "Asia", year == 2007)
+
+bottom5_asia <- asia_2007 %>%
+  slice_min(lifeExp, n = 5)
+
+bottom5_plot <- bottom5_asia %>%
+  ggplot(aes(x = reorder(country, lifeExp), y = lifeExp, fill = country)) +
+  geom_col() +
+  coord_flip() +
+  labs(
+    title = "Bottom 5 Asian Countries",
+    subtitle = "by Life Expectancy in 2007",
+    x = "Country",
+    y = "Life Expectancy"
+  ) +
+  theme_minimal() +
+  theme(legend.position = "none")
+
+bottom5_plot
+```
+
+### Key Insight
+
+The chart shows a clear difference between the highest and lowest life expectancy countries in Asia. 
+
+---
+
+## Animal Outcomes Count Chart
+
+This visualization used a reusable function to count and graph different categories from an animal outcomes dataset.
+
+```{r}
+draw_count_chart <- function(data, variable) {
+  data |> 
+    count({{ variable }}) |> 
+    arrange(desc(n)) |> 
+    slice_head(n = 10) |> 
+    ggplot(aes(x = reorder({{ variable }}, n), y = n)) +
+    geom_col() +
+    coord_flip() +
+    labs(
+      title = "Top 10 Counts",
+      x = "Category",
+      y = "Count"
+    )
+}
+```
+
+
+![Animal Outcomes Count Chart](animal-outcomes.png)
+
+![Animal Outcomes Count Chart](animal-outcomes-2.png)
+
+### Key Insight
+
+The chart shows which animal outcome categories appeared most often in the dataset. This type of chart is useful because it quickly summarizes categorical data. 
+
+---
+
+## Skills Demonstrated
+
+- Data wrangling
+- Filtering and joining datasets
+- Factor ordering
+- Reusable R functions
+- ggplot2 data visualization
+- Quarto reporting
+- Visual interpretation

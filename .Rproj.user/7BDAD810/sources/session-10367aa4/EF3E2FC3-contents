@@ -1,0 +1,30 @@
+project:
+  type: website
+  resources:
+    - projects/*.pdf
+
+website:
+  title: "Alexander Alonso Portfolio"
+
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+
+      - href: projects.qmd
+        text: Projects
+
+      - href: dashboard.qmd
+        text: Dashboard
+
+      - href: presentation.qmd
+        text: Presentation
+
+      - href: analytics.qmd
+        text: Google Analytics
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+

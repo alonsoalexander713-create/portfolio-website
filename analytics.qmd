@@ -1,0 +1,53 @@
+# Google Analytics 4 Work
+
+This page shows my work using Google Analytics 4 to see website performance, user behavior, and marketing opportunities. These assignments helped me learn how GA4 collects data, tracks events, shows traffic sources, and makes business decisions.
+
+## GA4 Setup and Data Streams
+
+A data stream is where website or app data enters a GA4 property. In this assignment, I reviewed the data stream setup and learned how GA4 connects a website to analytics reports.
+
+![GA4 Data Streams](ga4-data-streams.png)
+
+## Events and Conversions
+
+GA4 tracks actions as events. Important events can be viewing a product, adding an item to the cart, and completing a purchase. These events help businesses understand what users are doing before they convert.
+
+In my analysis, I identified these important events:
+
+-   View item: when a user views a product page
+-   Add to cart: when a user adds a product to their cart
+-   Purchase: when a user completes a purchase
+
+## Traffic Acquisition Analysis
+
+The traffic acquisition report helped me see which channels brought engaged users to the website. From the report, Cross-network had the strongest engaged sessions, with 30,788 engaged sessions.
+
+![GA4 Traffic Acquisition Report](ga4-traffic-acquisition.png)
+
+## Key Insight
+
+The main insight from this report is that traffic quality matters, not just quantity. A channel that brings users can be more valuable because those users are more likely to interact with the content, view products, or complete actions.
+
+From this, I would recommend putting more attention into the strongest traffic channels and testing campaigns that bring users who are likely to be engaged.
+
+## Funnel Exploration
+
+I also used GA4 funnel exploration to see how users moved in the purchase process. The funnel showed that 42,001 users started at the first open/visit step, but only about 1.1% completed a purchase. This means many users dropped off before buying.
+
+![GA4 Funnel Exploration](ga4-funnel.png)
+
+## Funnel Finding
+
+The biggest opportunity is improving the checkout or purchase process. If many users view products but don't complete a purchase, the business should look at problems like confusing checkout steps, weak product pages, high prices, or lack of trust.
+
+## GA4 Integrations
+
+GA4 can also connect with other tools, such as Google Ads and BigQuery. These integrations help businesses connect marketing activity with website performance.
+
+![GA4 Product Links and Integrations](ga4-integrations.png)
+
+## Why This Matters
+
+Google Analytics helps businesses make better marketing decisions. Instead of guessing, these businesses can use data to see where visitors come from, what they do on the website, and where they stop before fully buying something.
+
+This work clearly shows my ability to read analytics reports, explain data, and turn these findings into marketing recommendations.

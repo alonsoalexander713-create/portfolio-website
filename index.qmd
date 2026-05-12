@@ -1,0 +1,27 @@
+
+# Alexander Alonso
+
+![](profile.jpeg){width=40%}
+
+Welcome to my professional portfolio website.
+
+I am interested in digital marketing, SEO, data analytics, and business management. This website showcases my class projects, dashboards, Google Analytics work, and Quarto presentation skills.
+
+## About Me
+
+I am a student in Cal Poly Pomona, learning skills in marketing analytics, website optimization, and data visualization. I enjoy knowing how data can help businesses understand customers, improve marketing decisions, and measure performance.
+
+## Portfolio Focus
+
+This portfolio includes work related to:
+
+- Digital marketing
+- Search engine optimization
+- Google Analytics 4
+- Data visualization
+- Quarto and Revealjs
+- Business and marketing strategy
+
+## Career Interest
+
+My career interest is in marketing. I want to use data to help businesses make smarter decisions and improve their performance.

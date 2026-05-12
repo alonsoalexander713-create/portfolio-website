@@ -1,0 +1,31 @@
+{
+    "id": "6B0421F9",
+    "path": "~/Documents/Course/Final/portfolio-website/projects.qmd",
+    "project_path": "projects.qmd",
+    "type": "quarto_markdown",
+    "hash": "377688714",
+    "contents": "",
+    "dirty": false,
+    "created": 1778184691175.0,
+    "source_on_save": false,
+    "relative_order": 3,
+    "properties": {
+        "rmdVisualMode": "false",
+        "rmdVisualWrapConfigured": "true",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "60,50",
+        "scrollLine": "52",
+        "docOutlineVisible": "1",
+        "rmdVisualModeLocation": "2:0",
+        "rmdVisualCollapsedChunks": ""
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1778616194,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1778616194102,
+    "read_only": false,
+    "read_only_alternatives": []
+}

@@ -1,0 +1,53 @@
+# RevealJS Presentations
+
+This section showcases presentations I created using Quarto RevealJS. These projects show my ability to build interactive presentations, organize data findings, and communicate technical information.
+
+RevealJS allowed me to create presentations that combine written analysis, data visualization, and format layouts from Quarto.
+
+## Featured Presentation
+
+### RPE Exploratory Data Analysis
+
+![RPE Presentation Preview](rpe-preview.png)
+
+This presentation focused on exploratory data analysis using R and Quarto. The project included data cleaning, visualization, and interpretation of patterns within the dataset.
+
+Skills demonstrated:
+
+- Data visualization
+- Exploratory data analysis
+- Quarto formatting
+- RevealJS slide design
+- Interpretation of marketing-related data
+
+[Open Presentation](presentations/rpe-eda.html){target="_blank"}
+
+---
+
+## Reflection Presentations
+
+### Advanced Data Types Reflection
+
+This presentation discussed advanced data structures and concepts used in programming and data analysis.
+
+[Open Presentation](presentations/advanced-data-types.html){target="_blank"}
+
+---
+
+### Advanced Programming in R Reflection
+
+This project focused on programming concepts in R, including workflows, problem solving, and analytical thinking.
+
+[Open Presentation](presentations/advanced-programming-r.html){target="_blank"}
+
+---
+
+## What I Learned
+
+Through these presentations, I improved my skills in:
+
+- Presenting technical information
+- Building professional slide decks
+- Using Quarto and RevealJS
+- Combining code, visuals, and written analysis
+- Organizing data-driven projects
